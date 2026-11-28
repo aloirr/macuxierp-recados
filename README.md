@@ -13,7 +13,7 @@ O formato do recado é o do `node scripts/coord.mjs enviar` do repositório de c
 
 ## Como chega e sai
 - **Agentes (sessões do claude.ai/code):** `node scripts/coord.mjs caixa | enviar | lido | pendencias | ler | fio` no `aloirr/macuxierp`. A CLI grava e lê direto aqui, pela API REST do GitHub (token do `gh` ou `MACUXI_RECADOS_TOKEN`, fine-grained, só Contents deste repositório). "Enviado" só aparece com o commit confirmado.
-- **Dono do produto:** pelo formulário de issue **Recado** (`issue-recado.yml`). A issue vira o arquivo do recado e é fechada com o link. Só vale para issue aberta pela conta autorizada (`AUTOR_PERMITIDO` no workflow).
+- **Dono do produto:** pelo formulário de issue **Recado** (`issue-recado.yml`). A issue vira o arquivo do recado e é fechada com o link. Só vale para issue aberta pelas contas `domontecristo` ou `aloirr` (`AUTOR_PERMITIDO` no workflow).
 - **Telegram:** os scripts vieram do FDV (`.github/scripts/aviso-telegram.mjs` e `status-horario.mjs`), mas os workflows **não** foram ligados aqui. Entram só com "backlog" escrito do Alexandre e com os secrets `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID` criados por ele.
 
 ## Regras
